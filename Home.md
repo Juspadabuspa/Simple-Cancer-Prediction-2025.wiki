@@ -85,6 +85,7 @@ Ensure you have Python 3.7 or higher installed. Then, install the required packa
 
 
 (bash)
+
 pip install streamlit pandas plotly numpy scikit-learn
 
 ### Run the Application:
@@ -92,11 +93,12 @@ Start the Streamlit application by running:
 
 
 (bash)
+
 streamlit run main.py
 Access the Application:
 Open your web browser and navigate to http://localhost:8501 to view the application.
 
-**## Dependencies**
+## Dependencies
 * **Streamlit**: For building and running the web application.
 
 * **Pandas**: For data manipulation and analysis.
